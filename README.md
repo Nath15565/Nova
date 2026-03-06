@@ -1,0 +1,2 @@
+# Nova
+Multipurpose Discord Bot
